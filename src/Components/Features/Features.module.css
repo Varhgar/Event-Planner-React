@@ -1,0 +1,19 @@
+.features {
+    margin-top: 50px;
+}
+
+.features h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.features ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.features ul li {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+

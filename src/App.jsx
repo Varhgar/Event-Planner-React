@@ -1,6 +1,7 @@
 
 import './App.css'
-import EventPlanner from './Components/EventPlanner'
+import EventPlanner from './Pages/EventPlanner/EventPlanner'
+
 
 function App() {
   return (
